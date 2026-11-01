@@ -14,6 +14,9 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [The Fork/Join Framework in Java](https://nkamphoa.com/fork-join-framework-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=fork-join-framework-in-java)
+- [CompletableFuture in Java](https://nkamphoa.com/completablefuture-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=completablefuture-in-java)
+- [Future in Java](https://nkamphoa.com/future-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=future-in-java)
 - [ExecutorService in Java](https://nkamphoa.com/executor-service-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=executor-service-in-java)
 - [Thread Communication in Java](https://nkamphoa.com/thread-communication-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=thread-communication-in-java)
 - [Thread Synchronization in Java](https://nkamphoa.com/thread-synchronization-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=thread-synchronization-in-java)
@@ -21,8 +24,5 @@
 - [How to Create a Thread in Java](https://nkamphoa.com/how-to-create-a-thread-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-create-a-thread-in-java)
 - [Java 25 New Features](https://nkamphoa.com/java-25-new-features/?utm_source=rss&utm_medium=rss&utm_campaign=java-25-new-features)
 - [Constructors in Java: Definition, Types, and Best Practices](https://nkamphoa.com/constructors-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=constructors-in-java)
-- [Nested Classes vs Lambda Expressions: When to Use Each](https://nkamphoa.com/nested-classes-vs-lambda-expressions/?utm_source=rss&utm_medium=rss&utm_campaign=nested-classes-vs-lambda-expressions)
-- [Lambda Expression Syntax: Parameters and Body Explained](https://nkamphoa.com/lambda-expression-syntax-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=lambda-expression-syntax-in-java)
-- [Deleting Paths Safely in Java](https://nkamphoa.com/delete-paths-safely-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=delete-paths-safely-in-java)
 <!-- BLOG-POST-LIST:END -->
 
