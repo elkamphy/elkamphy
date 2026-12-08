@@ -14,6 +14,7 @@
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Using Callable in Java](https://nkamphoa.com/using-callable-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=using-callable-in-java)
 - [The Fork/Join Framework in Java](https://nkamphoa.com/fork-join-framework-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=fork-join-framework-in-java)
 - [CompletableFuture in Java](https://nkamphoa.com/completablefuture-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=completablefuture-in-java)
 - [Future in Java](https://nkamphoa.com/future-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=future-in-java)
@@ -23,6 +24,5 @@
 - [Thread Lifecycle in Java](https://nkamphoa.com/thread-lifecycle-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=thread-lifecycle-in-java)
 - [How to Create a Thread in Java](https://nkamphoa.com/how-to-create-a-thread-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-create-a-thread-in-java)
 - [Java 25 New Features](https://nkamphoa.com/java-25-new-features/?utm_source=rss&utm_medium=rss&utm_campaign=java-25-new-features)
-- [Constructors in Java: Definition, Types, and Best Practices](https://nkamphoa.com/constructors-in-java/?utm_source=rss&utm_medium=rss&utm_campaign=constructors-in-java)
 <!-- BLOG-POST-LIST:END -->
 
